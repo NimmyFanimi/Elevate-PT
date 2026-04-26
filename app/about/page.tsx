@@ -45,9 +45,9 @@ export default function AboutPage() {
           <div className="aspect-[21/9] relative overflow-hidden">
             <Image
               src="/images/trainer-hero.jpg"
-              alt="Personal trainer coaching a client during a training session"
+              alt="Personal trainer headshot portrait"
               fill
-              className="object-cover object-top"
+              className="object-contain object-center"
               priority
             />
           </div>
